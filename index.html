@@ -39,6 +39,7 @@ footer{margin-top:60px;color:var(--dim);border-top:1px solid var(--line);padding
 <a href="#keys">Keys</a>
 <a href="#config">Config</a>
 <a href="#sync">CalDAV</a>
+<a href="#projects">Projects</a>
 </nav>
 
 <div class="box"><pre>$ cargo install --git https://github.com/dabevlohn/ratcal
@@ -129,6 +130,22 @@ verify_tls = true</pre></div>
 
 <h2 id="sync">CalDAV sync</h2>
 <p>Sync is manual and never runs in the background. Run <code>ratcal --sync --dry-run</code> to see the plan first. Deleting an event locally sends a <code>DELETE</code> with <code>If-Match</code>. If the remote copy changed, the remote version is restored instead. The TUI asks for confirmation before deleting more than 5 events.</p>
+
+<h2 id="projects">Other projects</h2>
+<p class="tag">More Rust tools by <a href="https://github.com/dabevlohn">dabevlohn</a>.</p>
+<div class="grid">
+<div class="box"><h3><a href="https://github.com/dabevlohn/rand16">rand16</a></h3><p>A WASM plugin for Hyper-MCP that generates 16 random bytes and encodes them as base64url.</p></div>
+<div class="box"><h3><a href="https://github.com/dabevlohn/calam">calam</a></h3><p>Standalone service for files and messages inspection. Modular architecture, extensible.</p></div>
+<div class="box"><h3><a href="https://github.com/dabevlohn/himalaya2maildir">himalaya2maildir</a></h3><p>Rust crate and CLI that fetches mail through Himalaya CLI v3 and stores it as Maildir for notmuch.</p></div>
+<div class="box"><h3><a href="https://github.com/dabevlohn/ratcal">ratcal</a></h3><p>Calcurse clone with a proper month calendar view and CalDAV synchronization in one binary.</p></div>
+<div class="box"><h3><a href="https://github.com/dabevlohn/mop3">mop3</a></h3><p>Fork of mop3: a POP3 server that turns mail client requests into Mastodon API queries, with async threads.</p></div>
+<div class="box"><h3><a href="https://github.com/dabevlohn/gt.el">gt.el</a></h3><p>Emacs translation framework with many engines (upstream: lorniu/gt.el).</p></div>
+<div class="box"><h3><a href="https://github.com/dabevlohn/jwt-log-parser">jwt-log-parser</a></h3><p>Repository on GitHub.</p></div>
+<div class="box"><h3><a href="https://github.com/dabevlohn/tonmon">tonmon</a></h3><p>TON network monitor via WebSocket.</p></div>
+<div class="box"><h3><a href="https://github.com/dabevlohn/rag-article-rs">rag-article-rs</a></h3><p>Extremely fast, privacy-first Deep Research with SearXNG and Ollama.</p></div>
+<div class="box"><h3><a href="https://github.com/dabevlohn/ssg-tracker">ssg-tracker</a></h3><p>Repository on GitHub.</p></div>
+<div class="box"><h3><a href="https://github.com/dabevlohn/decode-rc-e2e-room">decode-rc-e2e-room</a></h3><p>All operations in one place to decrypt messages from a Rocket.Chat E2E room.</p></div>
+</div>
 
 <footer>ratcal · Rust + ratatui · <a href="https://github.com/dabevlohn/ratcal">github.com/dabevlohn/ratcal</a></footer>
 </main></body></html>
